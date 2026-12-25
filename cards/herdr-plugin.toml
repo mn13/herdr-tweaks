@@ -1,0 +1,18 @@
+id = "mn13.cards"
+name = "cards"
+version = "0.1.0"
+description = "Question cards: an agent files what it needs to ask you; a panel beside its chat shows them and takes your answers."
+platforms = ["macos", "linux"]
+min_herdr_version = "0.9.4"
+
+# Workspace tokens do not survive a server restart; the open cards do.
+[[startup]]
+command = ["zsh", "cards.zsh", "sync"]
+
+[[panes]]
+id = "cards"
+title = "Cards"
+placement = "popup"
+width = "85%"
+height = "85%"
+command = ["zsh", "cards.zsh", "ui"]

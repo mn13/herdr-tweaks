@@ -1,7 +1,7 @@
 id = "mn13.waiting-list"
 name = "waiting-list"
 version = "0.1.0"
-description = "A space at the top of the sidebar listing non-worker agents that are done or blocked."
+description = "A space at the top of the sidebar listing the chats with question cards you have not answered."
 platforms = ["macos", "linux"]
 min_herdr_version = "0.9.4"
 
